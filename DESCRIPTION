@@ -1,0 +1,14 @@
+Package: cdnetrcpp
+Type: Package
+Title: Coordinate-Descent Regularized Regression in C++17
+Version: 0.1.0
+Authors@R: person("Vivin Arya", "S", email = "vivinarya2@gmail.com", role = c("aut", "cre"))
+Description: Implements cyclic coordinate-descent Ridge and Lasso regression alongside single-pass regression metrics in C++17 via Rcpp.
+License: MIT + file LICENSE
+Encoding: UTF-8
+RoxygenNote: 7.3.2
+LinkingTo: Rcpp
+Imports: Rcpp
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+SystemRequirements: C++17
